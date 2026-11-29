@@ -458,4 +458,17 @@ footer a:hover {
   .mobile-navbar div dialog ul li a:hover {
     color: var(--primary-color);
   }
+  .mobile-navbar div dialog .drawer-header{
+    margin: 2rem 0;
+    justify-content: space-between;
+  }
+  .mobile-navbar div dialog .drawer-body{
+    padding-left: 0.3rem;
+  }
+  .mobile-navbar div dialog .drawer-body .navbar-nav {
+    margin-bottom: 2rem;
+  }
+  .mobile-navbar div dialog .drawer-header .btn-close{
+    margin-right: 1.5rem;
+  }
 }
